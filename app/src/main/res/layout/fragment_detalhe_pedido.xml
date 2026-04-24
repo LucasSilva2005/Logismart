@@ -5,10 +5,39 @@
     android:layout_height="match_parent"
     tools:context=".DetalhePedidoFragment">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtDetalhe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detalhes do pedido"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: Em trânsito"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Previsão: Hoje às 18h"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnRastreamento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver rastreamento"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
 
 </FrameLayout>
