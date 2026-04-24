@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- 🏠 HOME -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.logismart.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_home_to_pedidos"
+            app:destination="@id/pedidosFragment" />
+    </fragment>
+
+    <!-- 📦 PEDIDOS -->
+    <fragment
+        android:id="@+id/pedidosFragment"
+        android:name="com.example.logismart.PedidosFragment"
+        android:label="Pedidos">
+
+        <action
+            android:id="@+id/action_pedidos_to_detalhe"
+            app:destination="@id/detalhePedidoFragment" />
+    </fragment>
+
+    <!-- 📄 DETALHE DO PEDIDO -->
+    <fragment
+        android:id="@+id/detalhePedidoFragment"
+        android:name="com.example.logismart.DetalhePedidoFragment"
+        android:label="Detalhe do Pedido">
+
+        <!-- 🔥 Argumento (ID do pedido) -->
+        <argument
+            android:name="pedidoId"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_detalhe_to_rastreamento"
+            app:destination="@id/rastreamentoFragment" />
+    </fragment>
+
+    <!-- 🗺️ RASTREAMENTO -->
+    <fragment
+        android:id="@+id/rastreamentoFragment"
+        android:name="com.example.logismart.RastreamentoFragment"
+        android:label="Rastreamento" />
+
+    <!-- 🤖 ASSISTENTE -->
+    <fragment
+        android:id="@+id/assistenteFragment"
+        android:name="com.example.logismart.AssistenteFragment"
+        android:label="Assistente" />
+
+    <!-- 👤 PERFIL -->
+    <fragment
+        android:id="@+id/perfilFragment"
+        android:name="com.example.logismart.PerfilFragment"
+        android:label="Perfil">
+
+        <action
+            android:id="@+id/action_perfil_to_creditos"
+            app:destination="@id/creditosFragment" />
+    </fragment>
+
+    <!-- 📜 CRÉDITOS -->
+    <fragment
+        android:id="@+id/creditosFragment"
+        android:name="com.example.logismart.CreditosFragment"
+        android:label="Créditos" />
+
+</navigation>
