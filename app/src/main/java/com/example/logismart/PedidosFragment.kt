@@ -14,13 +14,13 @@ class PedidosFragment : Fragment(R.layout.fragment_pedidos) {
 
         val recycler = view.findViewById<RecyclerView>(R.id.recyclerPedidos)
 
-        // 🔥 Lista fake (simulando dados reais)
         val lista = listOf(
-            Pedido("123", "Em trânsito"),
-            Pedido("124", "Entregue"),
-            Pedido("125", "Separação")
+            Pedido("12345", "Em trânsito", "Previsão: 20/05 - 14h", TipoStatus.EM_TRANSITO),
+            Pedido("12310", "Separação", "Previsão: 21/05 - 09h", TipoStatus.SEPARACAO),
+            Pedido("12290", "Entregue", "18/05 - 11h", TipoStatus.ENTREGUE)
         )
 
+        // 🔥 FALTAVA ISSO
         val adapter = PedidoAdapter(lista) { pedido ->
 
             val bundle = Bundle()
