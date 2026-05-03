@@ -10,12 +10,5 @@ class PerfilFragment : Fragment(R.layout.fragment_perfil) {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-
-        // 🔥 Botão para ir para Créditos
-        val btnCreditos = view.findViewById<Button>(R.id.btnCreditos)
-
-        btnCreditos.setOnClickListener {
-            findNavController().navigate(R.id.action_perfil_to_creditos)
         }
     }
-}

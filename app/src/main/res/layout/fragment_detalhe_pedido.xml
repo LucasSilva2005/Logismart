@@ -23,16 +23,17 @@
                 android:id="@+id/btnBack"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/baseline_arrow_back_24"/>
+                android:src="@drawable/baseline_arrow_back_24" />
 
             <TextView
+                android:id="@+id/txtDetalhe"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Pedido #12345"
                 android:textSize="18sp"
                 android:textStyle="bold"
-                android:gravity="center"/>
+                android:gravity="center" />
         </LinearLayout>
 
         <!-- STATUS -->
@@ -49,13 +50,13 @@
                 android:text="Em trânsito"
                 android:padding="8dp"
                 android:textColor="#2E7D32"
-                android:layout_marginEnd="8dp"/>
+                android:layout_marginEnd="8dp" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Atualizado há 5 min"
-                android:textSize="12sp"/>
+                android:textSize="12sp" />
         </LinearLayout>
 
         <!-- CARD INFO -->
@@ -82,18 +83,18 @@
                         android:text="Previsão de entrega"
                         android:textStyle="bold"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:text="20/05/2025 - 14h"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#EEEEEE"/>
+                    android:background="#EEEEEE" />
 
                 <!-- Endereço -->
                 <LinearLayout
@@ -106,17 +107,17 @@
                         android:text="Endereço de entrega"
                         android:textStyle="bold"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:text="Rua das Flores, 123"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:text="São Paulo - SP"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
             </LinearLayout>
@@ -128,7 +129,7 @@
             android:textStyle="bold"
             android:layout_marginBottom="8dp"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
 
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
@@ -141,7 +142,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
-                <!-- ITEM -->
+                <!-- Rastrear -->
                 <LinearLayout
                     android:id="@+id/btnRastrear"
                     android:layout_width="match_parent"
@@ -152,17 +153,18 @@
                     <ImageView
                         android:layout_width="24dp"
                         android:layout_height="24dp"
-                        android:src="@drawable/baseline_search_24"/>
+                        android:src="@drawable/baseline_search_24" />
 
                     <TextView
                         android:text="Rastrear pedido"
                         android:layout_marginStart="12dp"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
 
+                <!-- Reagendar -->
                 <LinearLayout
                     android:id="@+id/btnReagendar"
                     android:layout_width="match_parent"
@@ -173,17 +175,18 @@
                     <ImageView
                         android:layout_width="24dp"
                         android:layout_height="24dp"
-                        android:src="@drawable/baseline_calendar_month_24"/>
+                        android:src="@drawable/baseline_calendar_month_24" />
 
                     <TextView
                         android:text="Reagendar entrega"
                         android:layout_marginStart="12dp"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
 
+                <!-- Cancelar -->
                 <LinearLayout
                     android:id="@+id/btnCancelar"
                     android:layout_width="match_parent"
@@ -194,17 +197,18 @@
                     <ImageView
                         android:layout_width="24dp"
                         android:layout_height="24dp"
-                        android:src="@drawable/baseline_exit_to_app_24"/>
+                        android:src="@drawable/baseline_exit_to_app_24" />
 
                     <TextView
                         android:text="Cancelar pedido"
                         android:layout_marginStart="12dp"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
 
+                <!-- Assistente -->
                 <LinearLayout
                     android:id="@+id/btnAssistente"
                     android:layout_width="match_parent"
@@ -214,14 +218,14 @@
 
                     <ImageView
                         android:layout_width="24dp"
-                        android:layout_height="24dp"/>
+                        android:layout_height="24dp"
+                        android:src="@drawable/baseline_support_agent_24" />
+
                     <TextView
                         android:text="Falar com assistente"
                         android:layout_marginStart="12dp"
                         android:layout_width="wrap_content"
-                        android:src="@drawable/baseline_support_agent_24"
-                        android:layout_height="wrap_content"/>
-
+                        android:layout_height="wrap_content" />
                 </LinearLayout>
 
             </LinearLayout>
